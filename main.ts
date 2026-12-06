@@ -805,7 +805,7 @@ function drawMap(mx, my, mw, mh) {
 // ---------- story data ----------
 const HEROES = [
   { n: 1, head: 'Coalition launches decisive response after Houthi missile at Riyadh',
-    teaser: 'A Houthi ballistic missile aimed at Riyadh is intercepted early on Saturday, while a strike on the Farasan port pier causes limited damage and no injuries. The coalition destroys a launch platform in Sanaa as the Houthis threaten Al Faisaliah Tower and Aramco HQ.',
+    teaser: 'One Houthi ballistic missile aimed at Riyadh is intercepted early on Saturday, while a strike on the Farasan port pier causes limited damage and no injuries. The coalition destroys 1 launch platform in Sanaa as the Houthis threaten Al Faisaliah Tower and Aramco HQ.',
     src: 'Reuters · SPA · Al Masirah', tag: 'CONFIRMED', region: 'Middle East' },
   { n: 2, head: 'Fujian tunnel fire kills 26 as truck tyres ignite',
     teaser: 'A semi-trailer\u2019s tyres ignite at 11:50 p.m. on Friday, 600 m from the exit of the 2.4 km Jikeng Tunnel in Fuding, Fujian. 22 people die at the scene and 4 more in hospital; 58 vehicles are trapped and 10 are injured, with 5 detained.',
